@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Jeevitha S</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Merriweather', 'serif'],
+            },
+          }
+        }
+      }
+    </script>
+    <style>
+        body { -webkit-print-color-adjust: exact; }
+        @media print {
+            body { background: white; padding: 0; }
+            .container { box-shadow: none; max-width: 100%; width: 100%; padding: 0; }
+            .no-print { display: none; }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 py-8 md:py-12">
+
+    <!-- Print Button -->
+    <div class="fixed bottom-6 right-6 no-print">
+        <button onclick="window.print()" class="bg-blue-600 hover:bg-blue-700 text-white rounded-full p-4 shadow-lg transition-all hover:scale-110">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+        </button>
+    </div>
+
+    <div class="container max-w-[210mm] mx-auto bg-white shadow-2xl p-8 md:p-12 text-gray-800">
+        
+        <!-- Header -->
+        <header class="text-center border-b-2 border-gray-800 pb-6 mb-6">
+            <h1 class="text-4xl font-bold text-gray-900 uppercase tracking-wide mb-3">Jeevitha S</h1>
+            <div class="flex flex-wrap justify-center items-center gap-x-3 gap-y-1 text-sm font-medium text-gray-700">
+                <a href="mailto:jeevithas012@gmail.com" class="hover:text-blue-600">jeevithas012@gmail.com</a>
+                <span class="text-gray-400">|</span>
+                <a href="tel:9629976192" class="hover:text-blue-600">9629976192</a>
+                <span class="text-gray-400">|</span>
+                <a href="https://linkedin.com/in/jeevithas012" target="_blank" class="hover:text-blue-600">linkedin.com/in/jeevithas012</a>
+                <span class="text-gray-400">|</span>
+                <a href="https://github.com/JEEVITHA846" target="_blank" class="hover:text-blue-600">github.com/JEEVITHA846</a>
+            </div>
+            <div class="mt-1 text-sm font-medium text-gray-700">
+                <a href="https://hackerrank.com/profile/jeevitha_ad231" target="_blank" class="hover:text-blue-600">hackerrank.com/profile/jeevitha_ad231</a>
+            </div>
+        </header>
+
+        <!-- Career Objective -->
+        <section class="mb-6">
+            <h2 class="text-lg font-bold uppercase text-gray-800 border-b border-gray-300 pb-1 mb-3">Career Objective</h2>
+            <p class="text-sm leading-relaxed text-gray-700 text-justify">
+                Aspiring AI and Data Science professional passionate about developing innovative software and design solutions. Seeking opportunities to apply skills in HTML, JavaScript, Java, React.js, and UI/UX Design to create impactful, user-focused digital experiences. Committed to continuous learning and contributing to technology-driven business growth.
+            </p>
+        </section>
+
+        <!-- Education -->
+        <section class="mb-6">
+            <h2 class="text-lg font-bold uppercase text-gray-800 border-b border-gray-300 pb-1 mb-3">Education</h2>
+            
+            <div class="mb-3">
+                <div class="flex justify-between items-baseline font-semibold text-gray-900 text-sm">
+                    <span>K. Ramakrishnan College of Technology</span>
+                    <span>2023 – 2027</span>
+                </div>
+                <div class="text-sm text-gray-700 italic">B.Tech – Artificial Intelligence and Data Science</div>
+                <ul class="list-disc list-inside text-sm text-gray-600 mt-1 ml-1">
+                    <li>Location: Trichy, Tamil Nadu</li>
+                    <li>CGPA: 7.5 | Expected Graduation: May 2027</li>
+                </ul>
+            </div>
+
+            <div>
+                <div class="flex justify-between items-baseline font-semibold text-gray-900 text-sm">
+                    <span>Little Angel Higher Secondary School</span>
+                    <span>2022 – 2023</span>
+                </div>
+                <div class="text-sm text-gray-700 italic">HSC – Namakkal</div>
+                <ul class="list-disc list-inside text-sm text-gray-600 mt-1 ml-1">
+                    <li>Percentage: 80%</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Technical Skills -->
+        <section class="mb-6">
+            <h2 class="text-lg font-bold uppercase text-gray-800 border-b border-gray-300 pb-1 mb-3">Technical Skills</h2>
+            <div class="text-sm text-gray-700 space-y-1">
+                <p><span class="font-bold text-gray-900">Programming:</span> HTML, JavaScript, Java, React.js</p>
+                <p><span class="font-bold text-gray-900">Design & Development:</span> UI/UX Design, Frontend Development, Content Writing</p>
+                <p><span class="font-bold text-gray-900">Tools:</span> VS Code, Git, Figma, Canva, IntelliJ</p>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="mb-6">
+            <h2 class="text-lg font-bold uppercase text-gray-800 border-b border-gray-300 pb-1 mb-3">Experience</h2>
+            
+            <div class="mb-4">
+                <div class="flex justify-between items-baseline font-semibold text-gray-900 text-sm">
+                    <span>Intern, Marpu Foundation – Remote</span>
+                    <span>July 2025</span>
+                </div>
+                <ul class="list-disc list-outside ml-5 text-sm text-gray-600 mt-1 space-y-0.5">
+                    <li>Completed 2-week internship on technical skills and software development practices</li>
+                    <li>Gained practical exposure to teamwork and project workflows</li>
+                </ul>
+            </div>
+
+            <div>
+                <div class="flex justify-between items-baseline font-semibold text-gray-900 text-sm">
+                    <span>Intern, InAmigos Foundation</span>
+                    <span>1 Month</span>
+                </div>
+                <ul class="list-disc list-outside ml-5 text-sm text-gray-600 mt-1 space-y-0.5">
+                    <li>Managed social media promotion and awareness campaigns</li>
+                    <li>Contributed to animal welfare and community service projects</li>
+                    <li>Strengthened teamwork, creativity, and time management skills</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="mb-6">
+            <h2 class="text-lg font-bold uppercase text-gray-800 border-b border-gray-300 pb-1 mb-3">Projects</h2>
+            
+            <div class="mb-3">
+                <div class="flex justify-between items-baseline font-semibold text-gray-900 text-sm">
+                    <span>Tic Tac Toe Game</span>
+                    <span>2024 – 2025</span>
+                </div>
+                <ul class="list-disc list-outside ml-5 text-sm text-gray-600 mt-1 space-y-0.5">
+                    <li>Developed an interactive Tic Tac Toe game using HTML, React.js, and JavaScript</li>
+                    <li>Implemented game logic and responsive UI for smooth user experience</li>
+                </ul>
+            </div>
+
+            <div class="mb-3">
+                <div class="flex justify-between items-baseline font-semibold text-gray-900 text-sm">
+                    <span>Project JEEV – Content Writing Project</span>
+                    <span>2024 – 2025</span>
+                </div>
+                <ul class="list-disc list-outside ml-5 text-sm text-gray-600 mt-1 space-y-0.5">
+                    <li>Authored and edited articles on emerging technologies and trends</li>
+                    <li>Enhanced writing and research skills through content development</li>
+                </ul>
+            </div>
+
+            <div>
+                <div class="flex justify-between items-baseline font-semibold text-gray-900 text-sm">
+                    <span>UI/UX Design Portfolio</span>
+                    <span>2024 – 2025</span>
+                </div>
+                <ul class="list-disc list-outside ml-5 text-sm text-gray-600 mt-1 space-y-0.5">
+                    <li>Designed interfaces for WhatsApp, Facebook, and Instagram mockups</li>
+                    <li>Built a personal portfolio website showcasing design capabilities</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section>
+            <h2 class="text-lg font-bold uppercase text-gray-800 border-b border-gray-300 pb-1 mb-3">Certifications & Achievements</h2>
+            <ul class="list-disc list-outside ml-5 text-sm text-gray-600 space-y-1">
+                <li><span class="font-semibold text-gray-800">UI/UX Design Certification</span> – User Interface & Experience Design</li>
+                <li><span class="font-semibold text-gray-800">Frontend Developer Certification</span> – Modern Web Development</li>
+                <li><span class="font-semibold text-gray-800">Full Stack Development Workshop</span> – React.js & Node.js (Kongunadu College)</li>
+                <li><span class="font-semibold text-gray-800">Unstop Participation</span> – Quizzine Competitions & Campus Ambassador</li>
+            </ul>
+        </section>
+
+    </div>
+</body>
+</html>
